@@ -1,0 +1,47 @@
+[
+  {
+    "base": "PHerc0139/segments/20260206000001-w047_2026020613/mesh/20260206000001-on-20250728140407-9.362um.tifxyz/",
+    "sha256": {
+      "x.tif": "198a35df477ccca327144516b896bd98455b24aa3288cf32f80a13defe822ce3",
+      "y.tif": "be1b65c4bb1914acc8dfda73c3ddb11be8889b1b48950e6db6dcb7a475f8ba9f",
+      "z.tif": "fe6491166f17667f1f3a6b3848fe4ce50ca5345d139e63ced6602d24d964dcfd",
+      "meta.json": "e57b5ef2d71998a1a77307b49a887cae613636370fa18e788b33387d6be1bebc"
+    }
+  },
+  {
+    "base": "PHerc0814/segments/20250925161630-auto_grown_20250925161630635/mesh/20250925161630-on-20250804134230-9.362um.tifxyz/",
+    "sha256": {
+      "x.tif": "e52291eebcd1785dbec24bd99f0e8c7faf74a6b1a95666523d1fcb2168d7be7a",
+      "y.tif": "0836889c47d622bba2f1eed32cf0cbc684229bf0f802b2596a1d6f5c338d90e2",
+      "z.tif": "117221e9595edbbc3c5fee59f6204202e679d8197fc2189176be78b0567b8131",
+      "meta.json": "a82e3aff36e1643961b5f82b44aa4e0fbf507791236348f8400acbc5315a696b"
+    }
+  },
+  {
+    "base": "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/mesh/20260220214732-on-20250821151531-9.366um.tifxyz/",
+    "sha256": {
+      "x.tif": "6da341cd503cc3ceaf96f6f559d7e3c7bc2ef23ddafce6fd60551fb9d070b942",
+      "y.tif": "44006942ed2c9529369a861c34ce2343be62d2743329ccee702a1b6db4e79d8b",
+      "z.tif": "35bcd9970826808800fefe0a62db0e49f0fa4a6f04a1272ca74ef3eae845dfee",
+      "meta.json": "30d5863f2dac76c52ea32141f69dd4303e92324dd3de3d86c7588d9612e44e68"
+    }
+  },
+  {
+    "base": "PHerc0172/segments/20251115002740-auto_grown_20251115002740308_0_flatboi/mesh/20251115002740-on-20261206143101-7.91um.tifxyz/",
+    "sha256": {
+      "x.tif": "8057b2bef121026476f6c4b47f370c70caea7644192e9ecc0402933f5841c7f5",
+      "y.tif": "e925cce7e21a25fc1f712418f0a03d126b7ea1a1d4f41a914da621b43b6b1295",
+      "z.tif": "f44eeb47d9fc887f2dc84ce83f2734aaee1b1af2674e64455d724463224af3fc",
+      "meta.json": "0879ff2eede99ba00ca06972a909cd6c98b50b6059decbe33fbd9fde737376dd"
+    }
+  },
+  {
+    "base": "PHerc0211/segments/20261028201525-crop1711-lines123-v9/mesh/20261028201525-on-20250821151803-9.362um.tifxyz/",
+    "sha256": {
+      "x.tif": "f0e5b5ddffa853112e730f43b02693cff69f7abbef12b16068786735fd774a6d",
+      "y.tif": "258708247c94bec01c4563e66e14f9689421e6ce1ee51f6d50c566267a188d4e",
+      "z.tif": "f8dc5b4c3a7e54bc27945d002bc3f7a617ee6be76ff960bde1653da2550b42ca",
+      "meta.json": "226a79efac5de59e45f21eba9488d70d98ca58881c05a6e64a6f7a104468ac20"
+    }
+  }
+]

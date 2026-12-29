@@ -1,0 +1,6 @@
+# Reproduction environment on CPython 3.13
+numpy==2.6.0
+scipy==1.18.1
+tifffile==2026.12.12
+imagecodecs==2026.11.11
+numcodecs==0.18.0

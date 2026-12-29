@@ -1,0 +1,38 @@
+{
+  "created_bjt": "2026-12-29 18:21 +08:00",
+  "development": [
+    "PHerc0139",
+    "PHerc0814"
+  ],
+  "reserved": [
+    "PHerc0841",
+    "PHerc0172",
+    "PHerc0211"
+  ],
+  "reference": "Held-out public traced coordinates, not physical truth",
+  "strategy": "Take four real hole footprints from PHerc0814 by increasing pixel count. Apply translated and quarter-turned footprints to traced areas of each mesh without sharing held-out points between tests. Choose positions with seeded permutation, before running estimators. Trial regions need two valid surrounding grid rings. Compare all predictions against the same hidden reference. Use size 15, 38, 60 and 103. Do not fit using the reserved scrolls.",
+  "baseline": [
+    "harmonic four-neighbor",
+    "discrete squared Laplacian",
+    "isotropic thin plate bending",
+    "affine thin plate RBF on a boundary ring"
+  ],
+  "primary": "Per-hole mean 3D error in volume voxels, equal-weight mean across holes and scrolls.",
+  "secondary": [
+    "median hole error",
+    "95th percentile point error",
+    "normal-direction absolute error on the reference",
+    "geometry flags",
+    "CPU time, not including IO"
+  ],
+  "deployment": "No change to inputs. Separate output folder, confidence/review flags. Only propose fills for small enclosed missing regions and show skipped reasons. Reject folds or broken boundaries. Do not assume an enclosed region was accidental.",
+  "frozen_at": "2026-12-29T18:33:30+08:00",
+  "file_sha256": {
+    "src/papyrus_gap.py": "d97a3997d94698d8388e57ab584f02b551a8589c5674274a21b2d3d6027771fb",
+    "benchmark/samples.json": "2430014e85c98f14f325fda2882650f796c3fea61244aae3e6abebc74abf49e2"
+  },
+  "sampling": "seed 241229 + scroll number. Per scroll, 16 repetitions, each of 4 footprints on the reserved scrolls and 18 on each development scroll. Mask positions are distinct. Three intact rings required in this experiment, 11-grid-cell margin.",
+  "additional_controls": "4-ring thin-plate RBF, cubic RBF, quintic RBF, Mat\u00e9rn-5/2 with fixed isotropic metric. Show full and identical selective subsets for all methods.",
+  "excluded": "Flag if min face dot below 0.9, min adjacent dot below 0.75, edges outside [0.5,1.5], negative estimate, nonfinite diagnostics, mean predicted RMS over 5% of pitch or peak over 12% of pitch. Defaults selected on two development meshes.",
+  "notes": "These are prior design notes, not external preregistration. This experiment is an internal holdout across three different public scrolls. All methods see the same visible points, not necessarily the same support radius."
+}

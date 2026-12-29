@@ -1,0 +1,113 @@
+{
+  "PHerc0139": {
+    "components": {
+      "border_connected": 1,
+      "keep_empty": 0,
+      "review_proposal": 0,
+      "protected_by_mask": 0
+    },
+    "sites": {
+      "observed": 108717,
+      "border_connected": 14507,
+      "keep_empty": 0,
+      "review_proposal": 0,
+      "protected_by_mask": 0
+    },
+    "reasons": {
+      "connected_to_outside": 1
+    },
+    "round_trip": false,
+    "unchanged_input": true
+  },
+  "PHerc0814": {
+    "components": {
+      "border_connected": 1,
+      "keep_empty": 20,
+      "review_proposal": 1,
+      "protected_by_mask": 0
+    },
+    "sites": {
+      "observed": 90591,
+      "border_connected": 151060,
+      "keep_empty": 3409,
+      "review_proposal": 40,
+      "protected_by_mask": 0
+    },
+    "reasons": {
+      "connected_to_outside": 1,
+      "uncertain": 11,
+      "sharp_turn": 2,
+      "area_limit": 8,
+      "irregular_step": 3,
+      "Needs two intact rings": 1
+    },
+    "round_trip": true,
+    "unchanged_input": true
+  },
+  "PHerc0841": {
+    "components": {
+      "border_connected": 1,
+      "keep_empty": 0,
+      "review_proposal": 0,
+      "protected_by_mask": 0
+    },
+    "sites": {
+      "observed": 37027,
+      "border_connected": 17725,
+      "keep_empty": 0,
+      "review_proposal": 0,
+      "protected_by_mask": 0
+    },
+    "reasons": {
+      "connected_to_outside": 1
+    },
+    "round_trip": false,
+    "unchanged_input": true
+  },
+  "PHerc0172": {
+    "components": {
+      "border_connected": 6,
+      "keep_empty": 46,
+      "review_proposal": 5,
+      "protected_by_mask": 0
+    },
+    "sites": {
+      "observed": 1256541,
+      "border_connected": 107919,
+      "keep_empty": 815,
+      "review_proposal": 25,
+      "protected_by_mask": 0
+    },
+    "reasons": {
+      "connected_to_outside": 6,
+      "irregular_step": 25,
+      "sharp_turn": 29,
+      "uncertain": 32,
+      "Needs two intact rings": 14
+    },
+    "round_trip": true,
+    "unchanged_input": true
+  },
+  "PHerc0211": {
+    "components": {
+      "border_connected": 8,
+      "keep_empty": 1,
+      "review_proposal": 0,
+      "protected_by_mask": 0
+    },
+    "sites": {
+      "observed": 22420,
+      "border_connected": 3374,
+      "keep_empty": 6,
+      "review_proposal": 0,
+      "protected_by_mask": 0
+    },
+    "reasons": {
+      "connected_to_outside": 8,
+      "sharp_turn": 1,
+      "uncertain": 1
+    },
+    "round_trip": false,
+    "unchanged_input": true
+  }
+}

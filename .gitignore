@@ -1,0 +1,11 @@
+*.tif
+*.tiff
+*.tifxyz/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+/cache/
+/run/
+*.whl
+.DS_Store

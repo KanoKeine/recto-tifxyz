@@ -1,0 +1,9 @@
+{
+  "reader": "vesuvius 0.2.4 \u00b7 reader.py + types.py",
+  "wheel_sha256": "d251c81b7b5e0bc1cc91589e9fdb6d795f71c4898161fa3b80e9fe52d27539a1",
+  "outputs": {
+    "PHerc0814": 90631,
+    "PHerc0172": 1256566,
+    "control_with_finer_mask_and_zero_coords": 2399
+  }
+}
